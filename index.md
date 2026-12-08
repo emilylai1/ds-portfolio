@@ -1,4 +1,6 @@
 # [Emily Lai]
+Contact: laiemi@oregonstate.edu
+
 My name is Emily Lai and my current goal is to become a radiologic technologist. I am currently pursuing a Bachelor’s in BioHealth Sciences and intend to apply to a Diagnostic Imaging program within the next few years to become certified radiologic technologist. Radiology is a field that relies heavily on technology and that is constantly evolving as technology and AI are introduced to it in different ways. As new tools and methods are developed and integrated into radiology, the roles and skill sets asked of technologists will change. I believe that as the field changes, so will my skills and career aspirations. I would like to use data science to understand and embrace the advancements coming to radiology, and to even possibly help other technologists do the same. A foundation in data science will also help me move forward through radiology by giving me an understanding of the changes coming to the field, and how to use analyses of these changes to guide my future decisions.
 
 ## Skills
